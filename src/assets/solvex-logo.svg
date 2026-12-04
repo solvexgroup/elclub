@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 48" width="295" height="48" role="img" aria-label="Solvex Group">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+  <path fill="url(#g)" d="M14 4H46L40 15H21L38 24V35L34 44H2L8 33H27L10 24V13Z"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path transform="translate(62 15)" d="M13 2.5C11.5 .8 9.5 0 7 0C3 0 1 2 1 4.8C1 10.8 13 7.4 13 13.3C13 16.1 10.8 18 7 18C4.3 18 2 17.1 .5 15.4" stroke="#0b1f3a" stroke-width="3.2"/>
+    <path transform="translate(83 15)" d="M8 0C13 0 16 4 16 9S13 18 8 18S0 14 0 9S3 0 8 0Z" stroke="#0b1f3a" stroke-width="3.2"/>
+    <path transform="translate(106 15)" d="M0 0V18H11" stroke="#0b1f3a" stroke-width="3.2"/>
+    <path transform="translate(124 15)" d="M0 0L7.5 18L15 0" stroke="#0b1f3a" stroke-width="3.2"/>
+    <path transform="translate(146 15)" d="M11 0H0V18H11M0 9H9.5" stroke="#0b1f3a" stroke-width="3.2"/>
+    <path transform="translate(164 15)" d="M0 0L13 18M13 0L0 18" stroke="#0b1f3a" stroke-width="3.2"/>
+    <path transform="translate(191 15)" d="M15 3.4C13.5 1.2 11.2 0 8.5 0C3.5 0 0 4 0 9S3.5 18 8.5 18S16 15 16 9.8H9.5" stroke="#0e7490" stroke-width="1.8"/>
+    <path transform="translate(214 15)" d="M0 18V0H7C14 0 14 10 7 10H0M7 10L13 18" stroke="#0e7490" stroke-width="1.8"/>
+    <path transform="translate(234 15)" d="M8 0C13 0 16 4 16 9S13 18 8 18S0 14 0 9S3 0 8 0Z" stroke="#0e7490" stroke-width="1.8"/>
+    <path transform="translate(257 15)" d="M0 0V11C0 20.3 14 20.3 14 11V0" stroke="#0e7490" stroke-width="1.8"/>
+    <path transform="translate(278 15)" d="M0 18V0H7.5C14.8 0 14.8 10.5 7.5 10.5H0" stroke="#0e7490" stroke-width="1.8"/>
+  </g>
+</svg>

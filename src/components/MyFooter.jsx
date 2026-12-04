@@ -2,6 +2,7 @@ import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import '../css/MyFooter.css'; // Custom CSS for footer
 import logo from '../assets/Logo-nobg.png'
+import solvexLogo from '../assets/solvex-logo-light.svg'
 import { Link } from 'react-scroll';
 function MyFooter() {
   return (
@@ -34,6 +35,10 @@ function MyFooter() {
             </div>
             <p className="legal-text">© elclubllc. All rights reserved.</p>
             <p className="legal-text"><a href="https://www.linkedin.com/company/divlynx/">Powered by divlynx Inc.</a></p>
+            <p className="solvex-credit">
+              <span>Built by</span>
+              <img src={solvexLogo} alt="Solvex Group" />
+            </p>
             <ul className="list-inline">
               <li className="list-inline-item"><a href="#">Terms & Conditions</a></li>
               <li className="list-inline-item"><a href="#">Privacy Policy</a></li>
