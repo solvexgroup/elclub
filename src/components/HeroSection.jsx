@@ -6,7 +6,7 @@ import img1 from '../assets/bg.jpg';
 import img2 from '../assets/bg2.png';
 import img3 from '../assets/bg3.jpg';
 import img4 from '../assets/bg4.jpg';
-import downArrow from '../assets/down-arrow.PNG'
+import downArrow from '../assets/down-arrow.png'
 function HeroSection() {
   const images = [img1, img2, img3, img4];
   const [currentImageIndex, setCurrentImageIndex] = useState(0);

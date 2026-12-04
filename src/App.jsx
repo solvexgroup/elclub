@@ -1,11 +1,11 @@
 import React from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css';
-import MyNavbar from './Components/MyNavbar';
-import HeroSection from './Components/HeroSection';
-import BrandLogos from './Components/BrandLogos';
+import MyNavbar from './components/MyNavbar';
+import HeroSection from './components/HeroSection';
+import BrandLogos from './components/BrandLogos';
 import ProductPage from './components/ProductPage';
 import ContactUs from './components/ContactUs';
-import MyFooter from './Components/MyFooter';
+import MyFooter from './components/MyFooter';
 import AboutUs from './components/AboutUs';
 import { CartProvider } from './CartContext'; // Adjust the path according to your structure
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
