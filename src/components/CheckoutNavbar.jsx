@@ -1,7 +1,7 @@
 import React from 'react';
 import { Navbar, Nav } from 'react-bootstrap';
 import 'bootstrap/dist/css/bootstrap.min.css';
-import logo from '../assets/Logo-nobg.png';
+import logo from '../assets/solvex-logo-light.svg';
 
 function CheckoutNavbar() {
   return (
@@ -10,8 +10,8 @@ function CheckoutNavbar() {
         <Navbar.Brand href="/" style={{ marginLeft: '40px' }}>
           <img
             src={logo}
-            alt="ElClub Logo"
-            style={{ height: '80px' }}
+            alt="Solvex Group"
+            style={{ height: '40px' }}
           />
         </Navbar.Brand>
         <Nav className="ms-auto" style={{ marginRight: '50px' }}>

@@ -1,8 +1,7 @@
 import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import '../css/MyFooter.css'; // Custom CSS for footer
-import logo from '../assets/Logo-nobg.png'
-import solvexLogo from '../assets/solvex-logo-light.svg'
+import logo from '../assets/solvex-logo-light.svg'
 import { Link } from 'react-scroll';
 function MyFooter() {
   return (
@@ -13,7 +12,7 @@ function MyFooter() {
         <Row className="align-items-center contact-row">
           <Col xs={12} md={4} className="text-center text-md-left">
           <Link to="naving" spy={true} smooth={true} offset={-30} duration={20}>
-            <img src={logo} alt="Company Logo" className="footer-logo mb-3" />
+            <img src={logo} alt="Solvex Group" className="footer-logo mb-3" />
             </Link>
           </Col>
           <Col xs={12} md={4} className="text-center">
@@ -35,10 +34,6 @@ function MyFooter() {
             </div>
             <p className="legal-text">© elclubllc. All rights reserved.</p>
             <p className="legal-text"><a href="https://www.linkedin.com/company/divlynx/">Powered by divlynx Inc.</a></p>
-            <p className="solvex-credit">
-              <span>Built by</span>
-              <img src={solvexLogo} alt="Solvex Group" />
-            </p>
             <ul className="list-inline">
               <li className="list-inline-item"><a href="#">Terms & Conditions</a></li>
               <li className="list-inline-item"><a href="#">Privacy Policy</a></li>

@@ -17,7 +17,7 @@
   }
   
   .footer-logo {
-    width: 100px;
+    width: 220px;
   }
   
   .social-icons a {
@@ -47,16 +47,4 @@
     margin-top: 20px;
     border-top: 1px solid #ccc;
     padding-top: 20px;
-  }
-
-  .solvex-credit {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    font-size: 12px;
-  }
-  
-  .solvex-credit img {
-    height: 28px;
   }

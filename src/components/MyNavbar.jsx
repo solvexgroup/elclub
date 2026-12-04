@@ -2,7 +2,7 @@ import { Navbar, Container, Nav, Offcanvas, Button } from 'react-bootstrap';
 import { useState } from 'react';
 import { useCart } from '../CartContext'; // Assuming you're using a cart context
 import cartIcon from '../assets/cart.png';
-import logo from '../assets/Logo-nobg.png';
+import logo from '../assets/solvex-logo-light.svg';
 import { Link } from 'react-scroll';
 import '../css/MyNavbar.css';
 import ProductPage from './ProductPage';
@@ -37,8 +37,8 @@ function MyNavbar() {
             <Navbar.Brand href="/">
                 <img
                   src={logo}
-                  alt="ElClub Logo"
-                  style={{ height: '80px' }}
+                  alt="Solvex Group"
+                  style={{ height: '40px' }}
                 />
             </Navbar.Brand>
             <Navbar.Toggle aria-controls="offcanvasNavbar" onClick={handleShow} />
