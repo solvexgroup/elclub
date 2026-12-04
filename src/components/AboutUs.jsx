@@ -30,9 +30,9 @@ const AboutUs = () => {
 
         {/* Text Content Section */}
         <Col xs={12} md={6}>
-          <h2>Welcome to El Club!</h2>
+          <h2>Welcome to Solvex Group!</h2>
           <p className="text-muted my-3">
-            At El Club, we are passionate about providing high-quality pet food and supplies that cater to your pets' nutritional needs. Whether you have a playful puppy, a curious kitten, or a senior companion, our products are designed to nourish and bring joy to your pets, ensuring they stay healthy and happy.
+            At Solvex Group, we are passionate about providing high-quality pet food and supplies that cater to your pets' nutritional needs. Whether you have a playful puppy, a curious kitten, or a senior companion, our products are designed to nourish and bring joy to your pets, ensuring they stay healthy and happy.
           </p>
           <h3 className="mt-4">Why Choose Us?</h3>
           <ul className="mt-3">

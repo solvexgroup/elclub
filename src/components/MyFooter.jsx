@@ -32,8 +32,8 @@ function MyFooter() {
               <a href="#"><i className="fab fa-linkedin-in"></i></a>
               <a href="#"><i className="fab fa-youtube"></i></a>
             </div>
-            <p className="legal-text">© elclubllc. All rights reserved.</p>
-            <p className="legal-text"><a href="https://www.linkedin.com/company/divlynx/">Powered by divlynx Inc.</a></p>
+            <p className="legal-text">© Solvex Group LLC. All rights reserved.</p>
+            <p className="legal-text"><a href="https://divlynx.com">Powered by divlynx Inc.</a></p>
             <ul className="list-inline">
               <li className="list-inline-item"><a href="#">Terms & Conditions</a></li>
               <li className="list-inline-item"><a href="#">Privacy Policy</a></li>

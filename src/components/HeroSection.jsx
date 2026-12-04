@@ -91,7 +91,7 @@ function HeroSection() {
       </div>
       {/* Welcome text */}
       <div className="text-center py-4">
-        <h1>Welcome to ElClub!</h1>
+        <h1>Welcome to Solvex Group!</h1>
         <p>because we care...</p>
         <img src={downArrow} alt="Down Arrow" style={{ height: '50px', marginLeft: '5px', marginTop:'30px' }} />
       </div>
